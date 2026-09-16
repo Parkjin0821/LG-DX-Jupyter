@@ -1,1 +1,1 @@
-# LG-DX-Jupyter
+# LG DX SChool Jupyter
